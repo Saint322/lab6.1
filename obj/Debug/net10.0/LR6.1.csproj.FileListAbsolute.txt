@@ -1,0 +1,14 @@
+/home/saint/Prog/LR6.1/bin/Debug/net10.0/LR6.1
+/home/saint/Prog/LR6.1/bin/Debug/net10.0/LR6.1.deps.json
+/home/saint/Prog/LR6.1/bin/Debug/net10.0/LR6.1.runtimeconfig.json
+/home/saint/Prog/LR6.1/bin/Debug/net10.0/LR6.1.dll
+/home/saint/Prog/LR6.1/bin/Debug/net10.0/LR6.1.pdb
+/home/saint/Prog/LR6.1/obj/Debug/net10.0/LR6.1.GeneratedMSBuildEditorConfig.editorconfig
+/home/saint/Prog/LR6.1/obj/Debug/net10.0/LR6.1.AssemblyInfoInputs.cache
+/home/saint/Prog/LR6.1/obj/Debug/net10.0/LR6.1.AssemblyInfo.cs
+/home/saint/Prog/LR6.1/obj/Debug/net10.0/LR6.1.csproj.CoreCompileInputs.cache
+/home/saint/Prog/LR6.1/obj/Debug/net10.0/LR6.1.dll
+/home/saint/Prog/LR6.1/obj/Debug/net10.0/refint/LR6.1.dll
+/home/saint/Prog/LR6.1/obj/Debug/net10.0/LR6.1.pdb
+/home/saint/Prog/LR6.1/obj/Debug/net10.0/LR6.1.genruntimeconfig.cache
+/home/saint/Prog/LR6.1/obj/Debug/net10.0/ref/LR6.1.dll
